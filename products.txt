@@ -1,0 +1,23 @@
+Vascline, Joy, 45, 200.0, India
+Vitamin C Serum, Garnier, 200, 1000.0, France
+Skin Cleanser, Cetaphil, 100, 280.0, Switzerland
+Sunscreen, joy, 200, 1500.0, India
+Moisturizing Cream, Nivea, 150, 500.0, Germany
+Face Wash, Himalaya, 98, 150.0, India
+Lip Balm, Maybelline, 50, 120.0, USA
+Hair Serum, L'Oreal, 100, 800.0, France
+Body Lotion, Vaseline, 250, 300.0, USA
+Shampoo, clear, 1172, 10.0, UK
+Conditioner, Pantene, 200, 450.0, USA
+Hand Cream, Neutrogena, 75, 350.0, USA
+Face Mask, The Body Shop, 96, 600.0, UK
+Eye Cream, Olay, 50, 60.0, USA
+Toner, clinique, 126, 1000.0, USA
+Makeup Remover, Bioderma, 250, 950.0, France
+Hair Oil, Parachute, 337, 150.0, India
+Deodorant, Axe, 150, 250.0, USA
+Perfume, Chanel, 99, 5000.0, France
+Foot Cream, Scholl, 100, 400.0, UK
+Sunscreen Gel, Neutrogena, 68, 700.0, USA
+Highlighter, parac, 20, 300.0, Nepal
+hair wax, nourish, 20, 300.0, France
